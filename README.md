@@ -1,7 +1,7 @@
 # SDRT APP
  It is library management system app
  
- #Problem statement
+ # Problem statement
  
  Many university libraries in India have not yet been fully computerised
 and they continue to embrace a manual approach in handling some
@@ -20,7 +20,7 @@ implemented by the institution to uphold the management and
 dissemination of library resource seamlessly.
 
 
-#Objective
+# Objective
 
 The aim of this project is to develop a system that can handle and
 manage some of the activities involved in a library efficiently and
